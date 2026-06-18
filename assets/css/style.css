@@ -1,0 +1,34 @@
+body{
+    background-color: #f8fafc;
+}
+
+.spinner{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(255,255,255,.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post-card{
+    border: 1px solid #334155;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.post-card .card-header{
+    background-color: #1e293b;
+    color: #fff;
+}
+
+.post-card .card-footer{
+    background-color: #e2e8f0;
+}
+
+.card-header h3{
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
